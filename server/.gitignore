@@ -1,0 +1,10 @@
+assets/external/
+assets/storage/
+*.db
+*.py[cod]
+__pycache__/
+build/
+dist/
+wheels/
+*.egg-info
+.venv/

@@ -1,0 +1,26 @@
+# OS / editor
+.DS_Store
+*.swp
+*.swo
+
+# Codex local metadata
+.agents/
+.codex/
+
+# Root-level local runtime leftovers
+assets/
+storage/
+
+# Client
+client/node_modules/
+client/build/
+
+# Server
+server/.venv/
+server/__pycache__/
+server/assets/storage/
+server/uploaded_files/
+
+# Python caches anywhere
+__pycache__/
+*.py[cod]

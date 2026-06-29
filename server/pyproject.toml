@@ -1,0 +1,16 @@
+[project]
+name = "pdf-app"
+version = "0.1.0"
+description = "FastAPI + PyMuPDF backend for PDF workflows"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.118.0",
+    "openpyxl>=3.1.5",
+    "pillow>=11.3.0",
+    "python-docx>=1.2.0",
+    "python-multipart>=0.0.20",
+    "python-pptx>=1.0.2",
+    "pymupdf>=1.27.2.3",
+    "uvicorn>=0.37.0",
+]
